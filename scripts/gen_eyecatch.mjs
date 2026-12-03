@@ -225,6 +225,7 @@ const posts = [
 	{ slug: 'candlestick-ohlcv-basics', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '基礎知識', icon: 'chart', title: 'OHLCVの基本' },
 	{ slug: 'bot-version-rollback', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'code', title: 'バージョン管理とロールバック' },
 	{ slug: 'exchange-hack-insurance-fund', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'shield', title: 'ハッキング時の資産保全' },
+	{ slug: 'spot-or-futures-for-bot', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '基礎知識', icon: 'scale', title: '現物と先物どちらが向く?' },
 ];
 
 function svgFor(p) {
