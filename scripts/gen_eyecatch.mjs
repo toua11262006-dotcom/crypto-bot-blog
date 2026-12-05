@@ -226,6 +226,7 @@ const posts = [
 	{ slug: 'bot-version-rollback', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'code', title: 'バージョン管理とロールバック' },
 	{ slug: 'exchange-hack-insurance-fund', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'shield', title: 'ハッキング時の資産保全' },
 	{ slug: 'spot-or-futures-for-bot', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '基礎知識', icon: 'scale', title: '現物と先物どちらが向く?' },
+	{ slug: 'crypto-tax-valuation-method', bg: '#4B1528', mid: '#ED93B1', light: '#FBEAF0', chipB: '#993556', chipT: '#F4C0D1', cat: '税金', icon: 'calc', title: '総平均法と移動平均法' },
 ];
 
 function svgFor(p) {
