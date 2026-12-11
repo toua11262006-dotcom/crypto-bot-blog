@@ -229,6 +229,7 @@ const posts = [
 	{ slug: 'crypto-tax-valuation-method', bg: '#4B1528', mid: '#ED93B1', light: '#FBEAF0', chipB: '#993556', chipT: '#F4C0D1', cat: '税金', icon: 'calc', title: '総平均法と移動平均法' },
 	{ slug: 'bot-config-yaml-toml', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '開発', icon: 'sliders', title: '設定の外部化' },
 	{ slug: 'volume-filter-strategy', bg: '#173404', mid: '#97C459', light: '#EAF3DE', chipB: '#3B6D11', chipT: '#C0DD97', cat: '戦略', icon: 'chart', title: '出来高フィルター' },
+	{ slug: 'bot-memory-monitoring-restart', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: 'メモリ監視と再起動' },
 ];
 
 function svgFor(p) {
