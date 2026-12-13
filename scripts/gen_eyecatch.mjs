@@ -230,6 +230,7 @@ const posts = [
 	{ slug: 'bot-config-yaml-toml', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '開発', icon: 'sliders', title: '設定の外部化' },
 	{ slug: 'volume-filter-strategy', bg: '#173404', mid: '#97C459', light: '#EAF3DE', chipB: '#3B6D11', chipT: '#C0DD97', cat: '戦略', icon: 'chart', title: '出来高フィルター' },
 	{ slug: 'bot-memory-monitoring-restart', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: 'メモリ監視と再起動' },
+	{ slug: 'stop-order-basics', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '基礎知識', icon: 'target', title: '逆指値注文とは?' },
 ];
 
 function svgFor(p) {
