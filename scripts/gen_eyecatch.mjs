@@ -231,6 +231,7 @@ const posts = [
 	{ slug: 'volume-filter-strategy', bg: '#173404', mid: '#97C459', light: '#EAF3DE', chipB: '#3B6D11', chipT: '#C0DD97', cat: '戦略', icon: 'chart', title: '出来高フィルター' },
 	{ slug: 'bot-memory-monitoring-restart', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: 'メモリ監視と再起動' },
 	{ slug: 'stop-order-basics', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '基礎知識', icon: 'target', title: '逆指値注文とは?' },
+	{ slug: 'bot-bug-loss-liability', bg: '#2C2C2A', mid: '#B4B2A9', light: '#F1EFE8', chipB: '#5F5E5A', chipT: '#D3D1C7', cat: 'リスク管理', icon: 'shield', title: '誤作動の自己責任' },
 ];
 
 function svgFor(p) {
