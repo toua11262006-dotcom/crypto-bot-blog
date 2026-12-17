@@ -232,6 +232,7 @@ const posts = [
 	{ slug: 'bot-memory-monitoring-restart', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: 'メモリ監視と再起動' },
 	{ slug: 'stop-order-basics', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '基礎知識', icon: 'target', title: '逆指値注文とは?' },
 	{ slug: 'bot-bug-loss-liability', bg: '#2C2C2A', mid: '#B4B2A9', light: '#F1EFE8', chipB: '#5F5E5A', chipT: '#D3D1C7', cat: 'リスク管理', icon: 'shield', title: '誤作動の自己責任' },
+	{ slug: 'backtest-vectorization-speedup', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '開発', icon: 'gauge', title: 'バックテスト高速化' },
 ];
 
 function svgFor(p) {
