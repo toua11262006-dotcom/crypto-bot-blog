@@ -234,6 +234,7 @@ const posts = [
 	{ slug: 'bot-bug-loss-liability', bg: '#2C2C2A', mid: '#B4B2A9', light: '#F1EFE8', chipB: '#5F5E5A', chipT: '#D3D1C7', cat: 'リスク管理', icon: 'shield', title: '誤作動の自己責任' },
 	{ slug: 'backtest-vectorization-speedup', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '開発', icon: 'gauge', title: 'バックテスト高速化' },
 	{ slug: 'exchange-pair-delisting', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'bug', title: '上場廃止への備え' },
+	{ slug: 'ntp-time-sync-bot-auth-error', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: '時刻ズレと認証エラー' },
 ];
 
 function svgFor(p) {
