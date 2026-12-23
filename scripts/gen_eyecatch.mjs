@@ -235,6 +235,7 @@ const posts = [
 	{ slug: 'backtest-vectorization-speedup', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '開発', icon: 'gauge', title: 'バックテスト高速化' },
 	{ slug: 'exchange-pair-delisting', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'bug', title: '上場廃止への備え' },
 	{ slug: 'ntp-time-sync-bot-auth-error', bg: '#042C53', mid: '#85B7EB', light: '#E6F1FB', chipB: '#185FA5', chipT: '#B5D4F4', cat: '運用', icon: 'gauge', title: '時刻ズレと認証エラー' },
+	{ slug: 'adl-auto-deleveraging-basics', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '基礎知識', icon: 'scale', title: 'ADL(自動デレバレッジ)' },
 ];
 
 function svgFor(p) {
