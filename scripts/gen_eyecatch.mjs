@@ -238,6 +238,7 @@ const posts = [
 	{ slug: 'adl-auto-deleveraging-basics', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '基礎知識', icon: 'scale', title: 'ADL(自動デレバレッジ)' },
 	{ slug: 'arbitrage-bot-basics', bg: '#173404', mid: '#97C459', light: '#EAF3DE', chipB: '#3B6D11', chipT: '#C0DD97', cat: '戦略', icon: 'scale', title: 'アービトラージとは?' },
 	{ slug: 'withdrawal-network-mismatch', bg: '#4A1B0C', mid: '#F0997B', light: '#FAECE7', chipB: '#993C1D', chipT: '#F5C4B3', cat: 'リスク', icon: 'send', title: '送金ネットワークの罠' },
+	{ slug: 'linear-inverse-futures-contract', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'scale', title: 'リニアとインバース契約' },
 ];
 
 function svgFor(p) {
