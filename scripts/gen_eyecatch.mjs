@@ -240,6 +240,7 @@ const posts = [
 	{ slug: 'withdrawal-network-mismatch', bg: '#4A1B0C', mid: '#F0997B', light: '#FAECE7', chipB: '#993C1D', chipT: '#F5C4B3', cat: 'リスク', icon: 'send', title: '送金ネットワークの罠' },
 	{ slug: 'bollinger-band-reversal-strategy', bg: '#173404', mid: '#97C459', light: '#EAF3DE', chipB: '#3B6D11', chipT: '#C0DD97', cat: '戦略', icon: 'chart', title: 'ボリンジャーバンド逆張り' },
 	{ slug: 'linear-inverse-futures-contract', bg: '#26215C', mid: '#AFA9EC', light: '#EEEDFE', chipB: '#534AB7', chipT: '#CECBF6', cat: '取引所', icon: 'scale', title: 'リニアとインバース契約' },
+	{ slug: 'negative-balance-protection', bg: '#2C2C2A', mid: '#B4B2A9', light: '#F1EFE8', chipB: '#5F5E5A', chipT: '#D3D1C7', cat: 'リスク管理', icon: 'shield', title: 'マイナス残高の保護' },
 ];
 
 function svgFor(p) {
